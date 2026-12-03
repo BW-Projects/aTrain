@@ -1,9 +1,10 @@
 """Central log of security-relevant events (#339).
 
-`aTrain start` calls setup_event_log(). Worker processes started with spawn do not
-get its handler, so only one process writes the file: RotatingFileHandler is not
-safe across processes. With fork, as in the Flatpak on ARM, a worker inherits the
-handler, so code that runs in a worker must not call log_event().
+`aTrain start` and `aTrain init` call setup_event_log(). Worker processes started
+with spawn do not get its handler, so only one process writes the file:
+RotatingFileHandler is not safe across processes. With fork, as in the Flatpak on
+ARM, a worker inherits the handler, so code that runs in a worker must not call
+log_event().
 
 Transcript text and the initial prompt do not belong in this log.
 """
