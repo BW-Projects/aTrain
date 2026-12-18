@@ -295,7 +295,7 @@ flatpak = [
 [package.metadata]
 requires-dist = [
     { name = "av", specifier = "<19" },
-    { name = "crisperwhisper", extras = ["transformers"], specifier = "==2.1.0" },
+    { name = "crisperwhisper", extras = ["transformers"], specifier = "==2.2.0" },
     { name = "dask", marker = "sys_platform == 'linux' and extra == 'gui'" },
     { name = "faster-whisper", specifier = "==1.2.1" },
     { name = "httpx", specifier = ">=0.28.1" },
@@ -304,7 +304,7 @@ requires-dist = [
     { name = "nicegui", marker = "extra == 'gui'", specifier = "==3.18.0" },
     { name = "numpy", specifier = "==2.4.6" },
     { name = "pandas", specifier = "==3.1.2" },
-    { name = "platformdirs", specifier = "==4.14.10" },
+    { name = "platformdirs", specifier = "==4.15.1" },
     { name = "pyannote-audio", specifier = "==4.2.0" },
     { name = "pywebview", marker = "extra == 'gui'", specifier = "==6.2.1" },
     { name = "pywebview", extras = ["gtk"], marker = "sys_platform == 'linux' and extra == 'gui'" },
@@ -732,7 +732,7 @@ wheels = [
 
 [[package]]
 name = "crisperwhisper"
-version = "2.1.0"
+version = "2.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "huggingface-hub" },
@@ -741,9 +741,9 @@ dependencies = [
     { name = "soxr" },
     { name = "tokenizers" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e4/b2/e4003b5fc19d6bd5ab4f79d7d1ffca80827aa2800e46c8cef3d242ee895a/crisperwhisper-2.1.0.tar.gz", hash = "sha256:cb4d2c7c744faa74bc75205de867598cefa08a994a1c8b3ca1cba60fc70927c5", size = 151659, upload-time = "2026-11-10T13:24:37.809Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/61/d6/104bf2353132d279470eec70c91ca4ed7e22d3bf2ce407c3edb7752463be/crisperwhisper-2.2.0.tar.gz", hash = "sha256:13e3e6b946967df8bf533eac46b71f887645855d610dfc779923ebeca6a2277d", size = 158763, upload-time = "2026-12-14T12:35:25.462Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/cb/ca/6de8ae6743ff5bd1c0ad248492ee5222385d793fe56d17843616d9f65b93/crisperwhisper-2.1.0-py3-none-any.whl", hash = "sha256:a3bd0820f9562a51f06b73c87b8129cbf57a9cd2c5e65c62f869db9cc180ffed", size = 122243, upload-time = "2026-11-10T13:24:36.531Z" },
+    { url = "https://files.pythonhosted.org/packages/02/00/d4e82df526f4517d501d7b77e8acd52a680f4f5cd6527e4642ef366cc8af/crisperwhisper-2.2.0-py3-none-any.whl", hash = "sha256:0cb35f37ea71034bcc39836a0403ce5ad0b6c0f1611edaeca374477e11c30633", size = 127605, upload-time = "2026-12-14T12:35:24.131Z" },
 ]
 
 [package.optional-dependencies]
@@ -2744,11 +2744,11 @@ wheels = [
 
 [[package]]
 name = "platformdirs"
-version = "4.14.10"
+version = "4.15.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/d5/be/01f40680d6981259c43e296bcd52145da40fdeca1899878df8c744165430/platformdirs-4.14.10.tar.gz", hash = "sha256:4c3da89ceb5c706064290a7c1e38bda618f8efeeecb10b738312a35ed6d9e2f0", size = 88600, upload-time = "2026-12-09T02:06:06.528Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a2/2d/ee27732f2e2f29a14cbeaebfb5ffd4cd35e1d4336116dfc868c66b8868e6/platformdirs-4.15.1.tar.gz", hash = "sha256:37a065fca59e22cfaa8774a1782e1583323c7675f6c2561f69a015d6669f6251", size = 90190, upload-time = "2026-12-15T00:35:16.39Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/30/d1/e53f93d1c9aa896c5ac3519fe96f159a04b7f2c141ffe44c5791014ea0ac/platformdirs-4.14.10-py3-none-any.whl", hash = "sha256:07e98f10d92bf06a67da3ed7c0ddaf972b44d2325294e42e63bf7ac56eb98207", size = 94491, upload-time = "2026-12-09T02:06:04.913Z" },
+    { url = "https://files.pythonhosted.org/packages/7f/ce/807b8c140698bef8dcd0d878ac05772db37971ba7c31f735aaba62632987/platformdirs-4.15.1-py3-none-any.whl", hash = "sha256:0240841bd188c9faa801d410c660650f3996f9e88c630ac94a3e7d9649f0b630", size = 95574, upload-time = "2026-12-15T00:35:14.959Z" },
 ]
 
 [[package]]
